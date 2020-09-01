@@ -32,8 +32,9 @@ Total offline memory:      0B
 **Disk model: Samsung SSD 860**
 
 #### Build from Scratch
-19.21user 2.78system 1:23:58elapsed 0%CPU (0avgtext+0avgdata 33692maxresident)k
-0inputs+3048outputs (0major+11414minor)pagefaults 0swaps
+18.35user 2.60system 29:10.22elapsed 1%CPU (0avgtext+0avgdata 37224maxresident)k
+1480inputs+5704outputs (7major+19237minor)pagefaults 0swaps
+
 
 #### Build with download cache, no sstate
 11.23user 1.37system 25:30.02elapsed 0%CPU (0avgtext+0avgdata 33984maxresident)k
