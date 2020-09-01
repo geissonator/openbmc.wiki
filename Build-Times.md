@@ -37,5 +37,6 @@ Total offline memory:      0B
 
 
 #### Build with download cache, no sstate
-11.23user 1.37system 25:30.02elapsed 0%CPU (0avgtext+0avgdata 33984maxresident)k
-656inputs+3016outputs (7major+10828minor)pagefaults 0swaps
+11.44user 1.44system 26:40.16elapsed 0%CPU (0avgtext+0avgdata 33572maxresident)k
+5712inputs+3080outputs (11major+10676minor)pagefaults 0swaps
+
